@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Khalena 
 
-I translate between data and business decisions, and working on understating AI  for intelligence work
+I translate between data and business decisions, and working on understating AI and Advance Analytics to make accesible.
 
 Hamburg · MSc BI & Data Science, ISM 2026 · Originally from Venezuela
 
