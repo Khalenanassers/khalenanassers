@@ -26,16 +26,6 @@ Working on my own tool for designing agent systems and estimating costs. Early s
 
 ---
 
-## Earlier work
-
-| Project | Question | Stack |
-|---|---|---|
-| [BMW Used Cars](https://github.com/Khalenanassers/BMW-used-cars-sales-analysis) | What drives resale price? | Python |
-| [Video Game Sales](https://github.com/Khalenanassers/-Video-Game-Sales-Analysis-Forecast) | Where is the market going? | Python |
-| [Customer Churn](https://github.com/Khalenanassers/Customer-Churn-Analysis) | Who's about to leave? | Python |
-
----
-
 ## Stack
 Python · R · SQL · Power BI · Excel ·AI (Google AI studio, Lovable, Claude Code & more)
 
