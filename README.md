@@ -8,22 +8,25 @@ Hamburg · MSc BI & Data Science, ISM 2026 · Originally from Venezuela
 
 ## What I'm working on
 
-LATAM Lab, Month 5: Pricing Intelligence
-LATAM Lab is a twelve month open source series that solves real business problems for Latin American SMEs with AI and analytics, using free or synthetic data. Month 5 is about pricing:
 
-Price elasticity estimates, backed by statistical tests that say how much to trust them.
-A Docker package, so the analysis runs on any machine.
-A price monitoring agent that runs the analysis when a market trigger fires, for example a competitor listing a lower price on a target page.
+### LATAM Lab — Month 5: Pricing Intelligence
+*LATAM Lab is a 12-month open-source series solving real business problems for Latin American SMEs with AI and analytics, using free or synthetic data.*
 
-Insights City
-Building a game for AI & Data Litaracy
+Month 5 focuses on **pricing**:
+- **Price Elasticity Estimates:** Backed by statistical tests that quantify how much to trust each estimate.
+- **Dockerized Pipeline:** Packaged in Docker so the analysis runs consistently on any machine.
+- **Price Monitoring Agent:** Automatically triggers the analysis when a market event fires (e.g., a competitor listing a lower price on a target page).
 
-Atalaya
-An analytics office in one app for small businesses in Latin America. Early stage.
+---
 
-Agent Forge
-Working on my own tool for designing agent systems and estimating costs. Early stage.
+### Insights City
+Building a game for AI & data literacy.
 
+### Atalaya `Early Stage`
+An analytics office in one app for small businesses in Latin America.
+
+### Agent Forge `Early Stage`
+A personal tool for designing agent systems and estimating costs.
 ---
 
 ## Stack
