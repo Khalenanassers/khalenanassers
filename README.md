@@ -8,12 +8,21 @@ Hamburg · MSc BI & Data Science, ISM 2026 · Originally from Venezuela
 
 ## What I'm working on
 
-**LATAM Lab** — Data and strategy case studies on Latin American markets. Real problems, real methods, business report included. Built for founders and analysts in LATAM who want applied work without the enterprise wrapper.
-[→ See the repo](https://github.com/Khalenanassers/LATAM-LAB)
+LATAM Lab, Month 5: Pricing Intelligence
+LATAM Lab is a twelve month open source series that solves real business problems for Latin American SMEs with AI and analytics, using free or synthetic data. Month 5 is about pricing:
 
-**Building & learning about Multi Agent systems* - to help decision making using AI
+Price elasticity estimates, backed by statistical tests that say how much to trust them.
+A Docker package, so the analysis runs on any machine.
+A price monitoring agent that runs the analysis when a market trigger fires, for example a competitor listing a lower price on a target page.
 
-**Chispa** *(Gemma 4 Good Hackathon, May 2026)* — AI literacy game for Spanish-speaking adults. Track: Digital Equity.
+Insights City
+Building a game for AI & Data Litaracy
+
+Atalaya
+An analytics office in one app for small businesses in Latin America. Early stage.
+
+Agent Forge
+Working on my own tool for designing agent systems and estimating costs. Early stage.
 
 ---
 
